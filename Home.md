@@ -10,6 +10,8 @@ https://www.quora.com/What-is-the-difference-between-L1-and-L2-regularization
 # Difference between Ridge and Lasso.
 https://discuss.analyticsvidhya.com/t/difference-between-ridge-regression-and-lasso-and-its-effect/3000
 
+# Interpreting ROC Curve
+http://gim.unmc.edu/dxtests/roc3.htm
 
 
 
