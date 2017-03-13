@@ -1,3 +1,6 @@
+# 50 ML Interview questions
+http://career.guru99.com/top-50-interview-questions-on-machine-learning/
+
 # Difference between generative models and discriminative models .
 https://en.wikipedia.org/wiki/Generative_model
 http://stats.stackexchange.com/questions/12421/generative-vs-discriminative
