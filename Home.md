@@ -1,7 +1,15 @@
-# Difference between generative models and discriminative models 
+# Difference between generative models and discriminative models .
 https://en.wikipedia.org/wiki/Generative_model
 http://stats.stackexchange.com/questions/12421/generative-vs-discriminative
 http://robotics.stanford.edu/~ang/papers/nips01-discriminativegenerative.pdf
+
+
+# Difference between L1 and L2 regularization .
+https://www.quora.com/What-is-the-difference-between-L1-and-L2-regularization
+
+# Difference between Ridge and Lasso.
+https://discuss.analyticsvidhya.com/t/difference-between-ridge-regression-and-lasso-and-its-effect/3000
+
 
 
 
