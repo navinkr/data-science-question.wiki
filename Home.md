@@ -1,6 +1,9 @@
 # 50 ML Interview questions
 http://career.guru99.com/top-50-interview-questions-on-machine-learning/
 
+# List of Data science interview questions
+http://www.itshared.org/2015/10/data-science-interview-questions.html
+
 # Difference between generative models and discriminative models .
 https://en.wikipedia.org/wiki/Generative_model
 http://stats.stackexchange.com/questions/12421/generative-vs-discriminative
