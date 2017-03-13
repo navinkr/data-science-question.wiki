@@ -13,6 +13,8 @@ https://discuss.analyticsvidhya.com/t/difference-between-ridge-regression-and-la
 # Interpreting ROC Curve
 http://gim.unmc.edu/dxtests/roc3.htm
 
+# Multiple Regression with Categorical Variables 
+http://www.psychstat.missouristate.edu/multibook/mlt08m.html
 
 
 
